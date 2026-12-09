@@ -1,6 +1,6 @@
 /**
  * @description Handler class for MembershipRenewalTrigger
- * Enforces data quality and business rules for AAUP Association Membership & Chapter CRM.
+ * Enforces data quality and business rules for Faculty Association Membership & Chapter CRM.
  */
 public with sharing class MembershipRenewalTriggerHandler {
     public static void validateRecords(List<Membership_Renewal__c> records) {

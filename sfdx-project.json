@@ -5,7 +5,7 @@
       "default": true
     }
   ],
-  "name": "sf-crm-aaup-membership",
+  "name": "sf-crm-faculty-association",
   "namespace": "",
   "sfdcLoginUrl": "https://login.salesforce.com",
   "sourceApiVersion": "68.0"

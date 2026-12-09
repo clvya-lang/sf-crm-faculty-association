@@ -1,5 +1,5 @@
 /**
- * @description Domain trigger for Membership_Renewal__c (AAUP Association Membership & Chapter CRM)
+ * @description Domain trigger for Membership_Renewal__c (Faculty Association Membership & Chapter CRM)
  * Rule: Ensures Dues Amount is greater than 0 on Paid renewals.
  */
 trigger MembershipRenewalTrigger on Membership_Renewal__c (before insert, before update) {
