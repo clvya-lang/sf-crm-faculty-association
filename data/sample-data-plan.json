@@ -1,0 +1,18 @@
+[
+  {
+    "sobject": "University_Chapter__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "University_Chapter__c.json"
+    ]
+  },
+  {
+    "sobject": "Membership_Renewal__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "Membership_Renewal__c.json"
+    ]
+  }
+]

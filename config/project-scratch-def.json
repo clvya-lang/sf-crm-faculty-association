@@ -1,0 +1,12 @@
+{
+  "orgName": "AAUP Association Membership & Chapter CRM",
+  "edition": "Developer",
+  "features": [
+    "EnableSetPasswordInApi"
+  ],
+  "settings": {
+    "lightningExperienceSettings": {
+      "enableS1DesktopEnabled": true
+    }
+  }
+}

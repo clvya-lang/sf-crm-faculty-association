@@ -1,0 +1,16 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Membership_Renewal__c",
+        "referenceId": "Membership_Renewal__cRef1"
+      },
+      "Name": "REN-2026-9901",
+      "University_Chapter__c": "@University_Chapter__cRef1",
+      "Dues_Amount__c": 265.0,
+      "Renewal_Status__c": "Paid",
+      "Renewal_Date__c": "2026-09-01",
+      "Auto_Renew_Enabled__c": true
+    }
+  ]
+}
